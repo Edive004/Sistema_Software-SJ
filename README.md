@@ -32,7 +32,7 @@ El sistema simula un entorno real donde se controlan errores, estados y operacio
 
 ---
 
-## ▶Ejecución del proyecto
+## Ejecución del proyecto
 
 Ubicado en la carpeta raíz del proyecto:
 
